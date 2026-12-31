@@ -1,0 +1,128 @@
+{
+  "units": "m per pixel of the actual cached spatial grid",
+  "radii_m": [
+    0.25,
+    1,
+    4,
+    16,
+    64,
+    256
+  ],
+  "grid_hw": [
+    9,
+    9
+  ],
+  "patch_px": 3,
+  "pixel_geometry": "nominal square sampling grid",
+  "preprocessing": "Offline PCHIP resamples wavelengths only. Runtime reflect padding/cropping and spectral augmentation do not resize spatial coordinates.",
+  "sources": {
+    "LongKou": {
+      "kernel_index": 0,
+      "effective_gsd_m": 0.463,
+      "raw_shape": [
+        550,
+        400,
+        270
+      ],
+      "evidence": "WHU-Hi official release, LongKou acquisition ground resolution.",
+      "urls": [
+        "https://rsidea.whu.edu.cn/resource_WHUHi_sharing.htm"
+      ]
+    },
+    "HanChuan": {
+      "kernel_index": 1,
+      "effective_gsd_m": 0.109,
+      "raw_shape": [
+        1217,
+        303,
+        274
+      ],
+      "evidence": "WHU-Hi official release, HanChuan acquisition ground resolution.",
+      "urls": [
+        "https://rsidea.whu.edu.cn/resource_WHUHi_sharing.htm"
+      ]
+    },
+    "Botswana": {
+      "kernel_index": 2,
+      "effective_gsd_m": 30,
+      "raw_shape": [
+        1476,
+        256,
+        145
+      ],
+      "evidence": "EO-1 Hyperion 30 m spatial sampling; Botswana benchmark dimensions match published description.",
+      "urls": [
+        "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-earth-observing-one-eo-1-hyperion",
+        "https://telin.ugent.be/~sanja/Papers/HyperspectralImaging/Liao_TGRS2013.pdf"
+      ]
+    },
+    "HongHu": {
+      "kernel_index": 3,
+      "effective_gsd_m": 0.043,
+      "raw_shape": [
+        940,
+        475,
+        270
+      ],
+      "evidence": "WHU-Hi official release, HongHu acquisition ground resolution.",
+      "urls": [
+        "https://rsidea.whu.edu.cn/resource_WHUHi_sharing.htm"
+      ]
+    },
+    "Loukia": {
+      "kernel_index": 4,
+      "effective_gsd_m": 30,
+      "raw_shape": [
+        249,
+        945,
+        176
+      ],
+      "evidence": "ISPRS 2017 SI TCIII/WG4 benchmark release Table 3, Loukia Hyperion 30 m.",
+      "urls": [
+        "https://www.isprs.org/society/si/SI-2017/ISPRS-SI2017-TC3_WG4_Karantzalos_Report.pdf"
+      ]
+    },
+    "Dioni": {
+      "kernel_index": 5,
+      "effective_gsd_m": 30,
+      "raw_shape": [
+        250,
+        1376,
+        176
+      ],
+      "evidence": "ISPRS 2017 SI TCIII/WG4 benchmark release Table 3, Dioni Hyperion 30 m.",
+      "urls": [
+        "https://www.isprs.org/society/si/SI-2017/ISPRS-SI2017-TC3_WG4_Karantzalos_Report.pdf"
+      ]
+    },
+    "Berlin": {
+      "kernel_index": 6,
+      "effective_gsd_m": 13.89,
+      "native_sensor_gsd_m": 30,
+      "raw_shape": [
+        1723,
+        476,
+        244
+      ],
+      "evidence": "The deployed data_HS_LR.mat matches the published upsampled Berlin benchmark dimensions. UniDiff section 4.1 explicitly identifies this 1723x476x244 grid as HSI resampled to the 13.89 m SAR grid. Adopt this published nominal grid spacing. The local MAT has no geotransform and its original download history is unavailable; this is a version identification from file identity/shape and literature, not a direct georeferencing measurement.",
+      "urls": [
+        "https://arxiv.org/html/2512.00261v1",
+        "https://github.com/danfenghong/ISPRS_S2FL"
+      ],
+      "rejected_metadata": "Local hymap_berlin.hdr describes another 3200x346x111 image at 3.6 m and is not this MAT file."
+    },
+    "Houston13": {
+      "kernel_index": 7,
+      "effective_gsd_m": 2.5,
+      "raw_shape": [
+        349,
+        1905,
+        144
+      ],
+      "evidence": "2013 GRSS contest release and matching local CASI ENVI header map info both specify 2.5 m.",
+      "urls": [
+        "https://www.grss-ieee.org/community/technical-committees/2013-ieee-grss-data-fusion-contest/"
+      ]
+    }
+  }
+}

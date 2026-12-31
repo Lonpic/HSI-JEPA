@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hsi-jepa"
+version = "0.1.0"
+description = "Spatial latent prediction for hyperspectral image classification"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6,<2.7", "numpy==1.26.4", "scipy==1.15.3", "scikit-learn==1.7.2"]
+
+[tool.setuptools.packages.find]
+include = ["hsi_jepa*"]

@@ -1,0 +1,66 @@
+[
+  {
+    "dataset": "LongKou",
+    "train": 180,
+    "val": 95,
+    "test": 204267,
+    "source": "splits/LongKou_seed0.npz",
+    "sha256": "c2b7c95cc538c521dda73f4208f93f3bce8e714e086e3f92db02af39dc6220cd"
+  },
+  {
+    "dataset": "HanChuan",
+    "train": 320,
+    "val": 92,
+    "test": 257118,
+    "source": "splits/HanChuan_seed0.npz",
+    "sha256": "0e2db2bb078c4f96a96413a0667e00ac984e709cef53cf1bb0ab11cab7ff15a7"
+  },
+  {
+    "dataset": "HongHu",
+    "train": 440,
+    "val": 88,
+    "test": 386165,
+    "source": "splits/HongHu_seed0.npz",
+    "sha256": "8812d2e65fee969359034f4e8da613f78fd07ef0836152c2efaf878122de3be5"
+  },
+  {
+    "dataset": "Houston13",
+    "train": 300,
+    "val": 95,
+    "test": 14634,
+    "source": "splits/Houston13_seed0.npz",
+    "sha256": "b03d1f0ba648a585e6df82c55c98c8d52a53985030b3f83be229bfc8bd898ec7"
+  },
+  {
+    "dataset": "Botswana",
+    "train": 280,
+    "val": 93,
+    "test": 2875,
+    "source": "splits/Botswana_seed0.npz",
+    "sha256": "9b63f7074535c9a798851b29966fd403e76bc796ed00e804b4676b5fe88a676f"
+  },
+  {
+    "dataset": "Indian",
+    "train": 315,
+    "val": 92,
+    "test": 9842,
+    "source": "splits/Indian_seed0.npz",
+    "sha256": "e0e939b361f702da06ff87711728c41d1c7e3087c5fd4d3700f188071973b50e"
+  },
+  {
+    "dataset": "Salinas",
+    "train": 320,
+    "val": 90,
+    "test": 53719,
+    "source": "splits/Salinas_seed0.npz",
+    "sha256": "b4592326c1f7bcb3c58551ea408ebeadbfa1b9cac5aa5dceb24535341d60e66e"
+  },
+  {
+    "dataset": "KSC",
+    "train": 260,
+    "val": 93,
+    "test": 4858,
+    "source": "splits/KSC_seed0.npz",
+    "sha256": "8383e5a987e9b90a75465a4ba2c689f00e73d177a8c4237042a1892eff0da429"
+  }
+]

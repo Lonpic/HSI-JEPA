@@ -1,0 +1,25 @@
+{
+  "repository": "https://github.com/Lonpic/HSI-JEPA",
+  "checkpoints": [
+    {
+      "model": "ssm",
+      "filename": "HSI-SSM-JEPA.pt",
+      "sha256": "c125770e20b5d0c092f2c2e14b73e69f2c5ef677e78e51bfa360593ea1618304",
+      "config": "configs/ssm.json",
+      "pretraining_seed": 5,
+      "bytes": 43438959,
+      "role": "release",
+      "release_tag": "v0.2.0-preview"
+    },
+    {
+      "model": "plr",
+      "filename": "HSI-PLR-JEPA.pt",
+      "sha256": "fc17abad366ebeeddcbe7a800f65290c9c2478c5639682f44d83090feee63081",
+      "config": "configs/plr.json",
+      "pretraining_seed": 5,
+      "bytes": 43438831,
+      "role": "release",
+      "release_tag": "v0.2.0-preview"
+    }
+  ]
+}

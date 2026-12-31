@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+runs/
+datasets/
+checkpoints/*
+!checkpoints/README.md
+!checkpoints/manifest.json
+.env
+.env.*
+*.log
+
+# Local author-review notes; excluded from the proposed public repository.
+/LOCAL_REVIEW.md
+/PUBLICATION_PLAN.md
+/results/supplementary/external_baseline_complexity_summary.json
+/results/supplementary/official_paper_b_complexity.json
+
+# Detailed experiment material is kept only in the local research archive.
+/configs/ablations/
+/configs/recorded_experiments/
+/results/supplementary/
+/results/
+/provenance/

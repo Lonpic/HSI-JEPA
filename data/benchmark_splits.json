@@ -1,0 +1,124 @@
+{
+  "coordinates_sha256": "7d4ebbecb141dd20d825b124dd18f061d730dc147e653d3b7e2c14d7e3c3d960",
+  "scenes": {
+    "Indian": {
+      "label_sha256": "3f6c028dceffedf3727ed44f1cb5e00a92debec71f9dd75f5cdd7db27ec5e0b0",
+      "shape": [
+        145,
+        145
+      ]
+    },
+    "LongKou": {
+      "label_sha256": "bb0da42540e5282a8ed8b0cbe5938792eb2fe418a6c9873438b1c0e779ff51ee",
+      "shape": [
+        550,
+        400
+      ],
+      "spatial_counts": {
+        "train": 180,
+        "val": 95,
+        "test": 86100,
+        "represented_classes": 8,
+        "classes": 9
+      }
+    },
+    "HanChuan": {
+      "label_sha256": "a49a5e5f41c965a5a1a277a3178c432198b8baa50019b7075aa5b5e20d9d3f0a",
+      "shape": [
+        1217,
+        303
+      ],
+      "spatial_counts": {
+        "train": 320,
+        "val": 92,
+        "test": 87422,
+        "represented_classes": 14,
+        "classes": 16
+      }
+    },
+    "HongHu": {
+      "label_sha256": "7b66acbe17d5d3e61b680c4113b87b3a1cef2de6c1ebb4875d389aa2dddd0a22",
+      "shape": [
+        940,
+        475
+      ],
+      "spatial_counts": {
+        "train": 440,
+        "val": 88,
+        "test": 90909,
+        "represented_classes": 15,
+        "classes": 22
+      }
+    },
+    "Houston13": {
+      "label_sha256": "2e5fbcbeadf7044df36e24260307a0bff74d61d8bec4fedd8ad8132a63afa600",
+      "shape": [
+        349,
+        1905
+      ],
+      "spatial_counts": {
+        "train": 300,
+        "val": 95,
+        "test": 8713,
+        "represented_classes": 14,
+        "classes": 15
+      }
+    },
+    "Botswana": {
+      "label_sha256": "4330fd7bbf076e26d13867d3c3031e24a13c377ecb8dc7414ee7ac05d9e6482f",
+      "shape": [
+        1476,
+        256
+      ],
+      "spatial_counts": {
+        "train": 280,
+        "val": 93,
+        "test": 1088,
+        "represented_classes": 11,
+        "classes": 14
+      }
+    },
+    "Salinas": {
+      "label_sha256": "98b12344d1cc9bdb4ad9538486badb6a04eaebd4a05e0d32cc03ac0c35f738f9",
+      "shape": [
+        512,
+        217
+      ],
+      "spatial_counts": {
+        "train": 320,
+        "val": 90,
+        "test": 11934,
+        "represented_classes": 12,
+        "classes": 16
+      }
+    },
+    "KSC": {
+      "label_sha256": "2a4e13a7d5321a91b79f17f359f21430bd68f1bb3075e8b34ab299674aa2ea90",
+      "shape": [
+        512,
+        614
+      ],
+      "spatial_counts": {
+        "train": 260,
+        "val": 93,
+        "test": 1810,
+        "represented_classes": 5,
+        "classes": 13
+      }
+    },
+    "WashingtonDCMall": {
+      "label_sha256": "d1604323e386bb5c2c7a2e0964e7e157e247b20bffc213db1b6f67c01ea57c54",
+      "shape": [
+        1280,
+        307
+      ],
+      "spatial_counts": {
+        "train": 140,
+        "val": 98,
+        "test": 4500,
+        "represented_classes": 6,
+        "classes": 7
+      }
+    }
+  }
+}

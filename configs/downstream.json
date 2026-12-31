@@ -1,0 +1,41 @@
+{
+  "datasets": [
+    "Indian",
+    "LongKou",
+    "HanChuan",
+    "HongHu",
+    "Houston13",
+    "Botswana",
+    "Salinas",
+    "KSC"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "split_seed": 0,
+  "epochs": 300,
+  "ft_mode": "staged",
+  "stage1_epochs": 30,
+  "batch_size": 512,
+  "train_num_perclass": 20,
+  "val_num": 100,
+  "lr_head": 0.0008,
+  "lr_pred": 8e-05,
+  "lr_post": 0.0005,
+  "weight_decay_head": 0.0005,
+  "weight_decay_pred": 1e-05,
+  "weight_decay_post": 1e-05,
+  "pool": "gauss",
+  "final_eval": "last",
+  "use_offline_pchip": true,
+  "offline_pchip_tag": "350_2500_128",
+  "norm_mode": "band_percentile_minmax",
+  "p_low": 1.0,
+  "p_high": 99.0,
+  "gpu_data_cache": true,
+  "gpu_full_test_cache": true
+}
