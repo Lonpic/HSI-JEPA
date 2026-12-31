@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hsi-jepa"
-version = "0.1.0"
+version = "0.2.0"
 description = "Spatial latent prediction for hyperspectral image classification"
 license = "MIT"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]

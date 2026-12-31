@@ -204,8 +204,8 @@ PLR 和 SSM 各提供一份预训练权重，供下游微调使用。论文结�
 
 | 模型 | 预训练目标 | 权重文件 | 配置 |
 |---|---|---|---|
-| **HSI-SSM-JEPA** | 空间结构匹配 | [HSI-SSM-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases) | [SSM](configs/ssm.json) |
-| **HSI-PLR-JEPA** | 逐点潜表示回归 | [HSI-PLR-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases) | [PLR](configs/plr.json) |
+| **HSI-SSM-JEPA** | 空间结构匹配 | [HSI-SSM-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases/download/v0.2.0/HSI-SSM-JEPA.pt) | [SSM](configs/ssm.json) |
+| **HSI-PLR-JEPA** | 逐点潜表示回归 | [HSI-PLR-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases/download/v0.2.0/HSI-PLR-JEPA.pt) | [PLR](configs/plr.json) |
 
 [下载权重](https://github.com/Lonpic/HSI-JEPA/releases) · [校验方法](checkpoints/README.md#中文说明) · [模型说明](docs/model_zoo.md)
 
@@ -226,13 +226,13 @@ python -m pip install -r requirements.txt
 
 ### 2. 下载预训练模型
 
-从 [GitHub Releases](https://github.com/Lonpic/HSI-JEPA/releases) 下载 `HSI-SSM-JEPA.pt`，放入 `checkpoints/`，在 CPU 上校验权重。
+下载 [HSI-SSM-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases/download/v0.2.0/HSI-SSM-JEPA.pt)，放入 `checkpoints/`，在 CPU 上校验权重。
 
 ```bash
 python scripts/verify_checkpoints.py --model ssm
 ```
 
-如使用 **HSI-PLR-JEPA**，下载 `HSI-PLR-JEPA.pt`，用 `--model plr` 校验，并相应修改训练命令中的权重路径和输出目录。
+如使用 **HSI-PLR-JEPA**，下载 [HSI-PLR-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases/download/v0.2.0/HSI-PLR-JEPA.pt)，用 `--model plr` 校验，并相应修改训练命令中的权重路径和输出目录。
 
 ### 3. 准备数据
 

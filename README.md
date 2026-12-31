@@ -206,8 +206,8 @@ The paper reports averages over five independent runs per model.
 
 | Model | Objective | Checkpoint | Recipe |
 |---|---|---|---|
-| **HSI-SSM-JEPA** | Spatial structure matching | [HSI-SSM-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases) | [SSM](configs/ssm.json) |
-| **HSI-PLR-JEPA** | Pointwise latent regression | [HSI-PLR-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases) | [PLR](configs/plr.json) |
+| **HSI-SSM-JEPA** | Spatial structure matching | [HSI-SSM-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases/download/v0.2.0/HSI-SSM-JEPA.pt) | [SSM](configs/ssm.json) |
+| **HSI-PLR-JEPA** | Pointwise latent regression | [HSI-PLR-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases/download/v0.2.0/HSI-PLR-JEPA.pt) | [PLR](configs/plr.json) |
 
 [Download weights](https://github.com/Lonpic/HSI-JEPA/releases) · [Verify the files](checkpoints/README.md) · [Model guide](docs/model_zoo.md)
 
@@ -228,13 +228,13 @@ python -m pip install -r requirements.txt
 
 ### 2. Download pretrained models
 
-Download `HSI-SSM-JEPA.pt` from [GitHub Releases](https://github.com/Lonpic/HSI-JEPA/releases), save it in `checkpoints/` and verify it on the CPU.
+Download [HSI-SSM-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases/download/v0.2.0/HSI-SSM-JEPA.pt), save it in `checkpoints/` and verify it on the CPU.
 
 ```bash
 python scripts/verify_checkpoints.py --model ssm
 ```
 
-For **HSI-PLR-JEPA**, use `HSI-PLR-JEPA.pt` and `--model plr`. Change the checkpoint and output paths in the training commands accordingly.
+For **HSI-PLR-JEPA**, use [HSI-PLR-JEPA.pt](https://github.com/Lonpic/HSI-JEPA/releases/download/v0.2.0/HSI-PLR-JEPA.pt) and `--model plr`. Change the checkpoint and output paths in the training commands accordingly.
 
 ### 3. Prepare datasets
 

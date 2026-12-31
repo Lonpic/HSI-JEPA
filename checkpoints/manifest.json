@@ -9,7 +9,7 @@
       "pretraining_seed": 5,
       "bytes": 43438959,
       "role": "release",
-      "release_tag": "v0.2.0-preview"
+      "release_tag": "v0.2.0"
     },
     {
       "model": "plr",
@@ -19,7 +19,7 @@
       "pretraining_seed": 5,
       "bytes": 43438831,
       "role": "release",
-      "release_tag": "v0.2.0-preview"
+      "release_tag": "v0.2.0"
     }
   ]
 }
