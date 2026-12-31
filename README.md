@@ -360,3 +360,7 @@ Use the [PLR recipe](configs/plr.json) for pointwise regression.
   doi     = {10.1109/JSTARS.2026.3769738}
 }
 ```
+
+## License
+
+The [MIT License](LICENSE) covers the HSI-JEPA source code and both pretrained checkpoints (PLR and SSM).

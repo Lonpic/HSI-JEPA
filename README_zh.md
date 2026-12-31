@@ -358,3 +358,7 @@ python pretrain.py --config configs/ssm.json --data-root /path/to/datasets --out
   doi     = {10.1109/JSTARS.2026.3769738}
 }
 ```
+
+## 许可证
+
+HSI-JEPA 源代码和 PLR、SSM 两份预训练权重均采用 [MIT 许可证](LICENSE)。

@@ -12,6 +12,8 @@ Place each `.pt` file in `checkpoints/` alongside [manifest.json](manifest.json)
 | `HSI-SSM-JEPA.pt` | Spatial structure matching | [SSM](../configs/ssm.json) |
 | `HSI-PLR-JEPA.pt` | Pointwise latent regression | [PLR](../configs/plr.json) |
 
+Both pretrained checkpoints are released under the [MIT License](../LICENSE).
+
 Run the following check on CPU from the repository root. Use `--model ssm` or `--model plr` for one file.
 
 ```bash
@@ -27,6 +29,8 @@ Run `finetune.py` to learn a target-scene classifier. Point `evaluate.py` at the
 `latest.pt`. [Evaluation protocols](../docs/benchmarks.md)
 
 ## 中文说明
+
+PLR 和 SSM 两份预训练权重均采用 [MIT 许可证](../LICENSE)。
 
 从 [GitHub Releases](https://github.com/Lonpic/HSI-JEPA/releases) 下载所需的权重，放在 `checkpoints/` 下，与 [manifest.json](manifest.json) 同级。
 在仓库根目录运行上方命令即可在 CPU 上校验两份权重。只下载一份时，加上 `--model ssm` 或 `--model plr`。
